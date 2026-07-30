@@ -41,7 +41,7 @@ do
     {
         Console.WriteLine("Please enter a valid number");
     }
-    else if(Mem01.age < 16 || Mem01.age > 50)
+    else if (Mem01.age < 16 || Mem01.age > 50)
     {
         Console.WriteLine("The specified age range is 16 to 50.");
     }
@@ -78,7 +78,7 @@ Console.Clear();
 Console.ForegroundColor = ConsoleColor.Green;
 Console.WriteLine("=======^^ Member Data ^^========");
 Console.WriteLine($"id: {Mem01.id}");
-Console.WriteLine($"Name: {Mem01.name}"); 
+Console.WriteLine($"Name: {Mem01.name}");
 Console.WriteLine($"Age: {Mem01.age}");
 Console.WriteLine($"Gender: {Mem01.Gender}");
 Console.WriteLine($"shipType: {Mem01.MembershipType}");
