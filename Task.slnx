@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Member/Member.csproj" />
+  <Project Path="Task/Task.csproj" />
+</Solution>
